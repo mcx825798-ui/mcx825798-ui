@@ -5,18 +5,49 @@
 </p>
 
 <p align="center">
-  <img alt="C++" src="https://img.shields.io/badge/C++-17-00599C?logo=cplusplus&logoColor=white">
+  <b>Languages</b><br>
+  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white">
   <img alt="C#" src="https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white">
-  <img alt="ASP.NET" src="https://img.shields.io/badge/ASP.NET-512BD4?logo=dotnet&logoColor=white">
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white">
-  <img alt="React" src="https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB">
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white">
-  <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white">
   <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white">
+  <img alt="Shell" src="https://img.shields.io/badge/Shell-4EAA25?logo=gnubash&logoColor=white">
+  <br>
+  <b>Backend</b><br>
+  <img alt=".NET" src="https://img.shields.io/badge/.NET-512BD4?logo=dotnet&logoColor=white">
+  <img alt="ASP.NET" src="https://img.shields.io/badge/ASP.NET-512BD4?logo=dotnet&logoColor=white">
+  <img alt="Microsoft Graph" src="https://img.shields.io/badge/Microsoft%20Graph-0078D4">
+  <img alt="MVVM" src="https://img.shields.io/badge/MVVM-6C6C6C">
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white">
+  <img alt="Express" src="https://img.shields.io/badge/Express-000000?logo=express&logoColor=white">
+  <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white">
+  <img alt="JWT" src="https://img.shields.io/badge/JWT-000000?logo=jsonwebtokens&logoColor=white">
   <img alt="gRPC" src="https://img.shields.io/badge/gRPC-244c5a?logo=google&logoColor=white">
+  <img alt="Protobuf" src="https://img.shields.io/badge/Protobuf-4285F4">
+  <img alt="ZooKeeper" src="https://img.shields.io/badge/ZooKeeper-D22128?logo=apache&logoColor=white">
+  <img alt="OpenAPI" src="https://img.shields.io/badge/OpenAPI-6BA539?logo=swagger&logoColor=white">
+  <img alt="CMake" src="https://img.shields.io/badge/CMake-064F8C?logo=cmake&logoColor=white">
+  <img alt="GoogleTest" src="https://img.shields.io/badge/GoogleTest-4285F4?logo=google&logoColor=white">
+  <br>
+  <b>Frontend</b><br>
+  <img alt="React" src="https://img.shields.io/badge/React-20232A?logo=react&logoColor=white">
+  <img alt="Vite" src="https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white">
+  <img alt="TanStack Query" src="https://img.shields.io/badge/TanStack%20Query-FF4154?logo=reactquery&logoColor=white">
+  <img alt="Vitest" src="https://img.shields.io/badge/Vitest-6E9F18?logo=vitest&logoColor=white">
+  <img alt="Tauri" src="https://img.shields.io/badge/Tauri-24C8DB?logo=tauri&logoColor=white">
+  <br>
+  <b>AI</b><br>
+  <img alt="OpenAI API" src="https://img.shields.io/badge/OpenAI%20API-412991?logo=openai&logoColor=white">
+  <img alt="RAG" src="https://img.shields.io/badge/RAG-1F6F5C">
+  <img alt="Embeddings" src="https://img.shields.io/badge/Embeddings-1F6F5C">
+  <img alt="MCP" src="https://img.shields.io/badge/MCP-000000">
+  <img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-D97757?logo=claude&logoColor=white">
+  <img alt="GitHub Copilot" src="https://img.shields.io/badge/GitHub%20Copilot-000000?logo=githubcopilot&logoColor=white">
+  <br>
+  <b>Tools</b><br>
+  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white">
+  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white">
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black">
   <img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?logo=amazonwebservices&logoColor=white">
-  <img alt="Claude Code" src="https://img.shields.io/badge/Claude_Code-D97757?logo=claude&logoColor=white">
-  <img alt="GitHub Copilot" src="https://img.shields.io/badge/GitHub_Copilot-000000?logo=githubcopilot&logoColor=white">
 </p>
 
 ---
