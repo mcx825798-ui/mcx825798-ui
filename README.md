@@ -19,7 +19,7 @@
 
 ---
 
-## 💼 Internship
+## 💼 Experience
 
 | Role | What I did |
 |---|---|
