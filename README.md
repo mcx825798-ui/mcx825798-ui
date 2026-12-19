@@ -76,7 +76,7 @@
 | Project | What it is |
 |---|---|
 | 📄 **[Resume Helper AI](https://github.com/mcx825798-ui/resume-helper-ai)** | Tracks jobs and applications, compares a résumé with a job description and suggests rewrites grounded in a résumé guide (RAG). A server-side check flags rewrites that add numbers, tools or claims that are not in the original. React, TypeScript, Node.js, Express, MongoDB, 257 automated tests. |
-| ✨ **[CreatorPilot](https://github.com/mcx825798-ui/creator-pilot-demo)** | Desktop AI content workbench for solo creators. It turns a topic into a checked post and publishes to X as text, an image, or a short video, with human approval before anything goes out. Tauri, React, a local Python sidecar, and AWS (Lambda, DynamoDB, Fargate). A team project of about 10 people, so the source is private and the repo holds a demo video and the architecture. I built the shared React component library and its CI and packaging. |
+| ✨ **[CreatorPilot](https://github.com/mcx825798-ui/creator-pilot-demo)** | Desktop AI content workbench for solo creators. It turns a topic into a checked post and publishes to X as text, an image, or a short video, with human approval before anything goes out. Tauri, React, a local Python sidecar, and AWS (Lambda, DynamoDB, Fargate). A team project of about 10 people, so the source is private and the repo holds a demo video and the architecture.
 
 <details open>
 <summary><b>Highlights</b></summary>
@@ -94,7 +94,6 @@
 - 🔁 A quality loop where each draft is checked by rules and by an evaluator that must quote evidence
 - 🐦 Platform rules in code for X, such as character counting and thread splitting
 - 🎬 Optional image or short text-led video after the text is final
-- 🛠️ My part: the shared React component library, its CI and packaging
 
 </details>
 
