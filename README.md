@@ -9,7 +9,7 @@ I'm looking for **software engineering roles in C++, AI full-stack and C#**.
 - **[High-Performance Logger](https://github.com/mcx825798-ui/high-performance-logger)**: a C++17 logging library for Linux and Windows.
   Memory-mapped double buffering, streaming Zstd compression, AES encryption with an ECDH-derived key,
   crash recovery, size-based file rotation, and an offline decoder.
-- **[CookRPC](https://github.com/mcx825798-ui/rpc)**: a from-scratch C++17 RPC framework.
+- **[RPC](https://github.com/mcx825798-ui/rpc)**: a from-scratch C++17 RPC framework.
   Custom wire protocol, JSON or Protobuf serialization, an `epoll`/`kqueue` reactor with a priority thread pool,
   ZooKeeper service discovery, and client-side load balancing.
 - **[Meeting Server](https://github.com/mcx825798-ui/meeting-server-main)**: a gRPC control plane for video meetings.
@@ -22,7 +22,7 @@ I'm looking for **software engineering roles in C++, AI full-stack and C#**.
   description and suggests rewrites grounded in a résumé guide through retrieval (RAG). A server-side check flags rewrites
   that add numbers, tools or claims not in the original. React, TypeScript, Node.js, Express, MongoDB; 257 automated tests.
 - **[CreatorPilot](https://github.com/mcx825798-ui/creator-pilot-demo)**: a desktop AI content workbench for solo creators
-  (Tauri, React, a Python sidecar, AWS). A team project of about 10 people, so the source is private and the repo
+  (Tauri, React, a Python sidecar, AWS). A team project of about 10 people, the source is private and the repo
   holds a demo video and the architecture.
 
 ## Looking for
