@@ -6,6 +6,8 @@
 
 <p align="center">
   <img alt="C++" src="https://img.shields.io/badge/C++-17-00599C?logo=cplusplus&logoColor=white">
+  <img alt="C#" src="https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white">
+  <img alt="ASP.NET" src="https://img.shields.io/badge/ASP.NET-512BD4?logo=dotnet&logoColor=white">
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white">
   <img alt="React" src="https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB">
   <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white">
