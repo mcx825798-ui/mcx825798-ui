@@ -41,4 +41,6 @@
 
 ## 📫 Find me
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-gaoyuanma-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gaoyuanma/)
+[![Email](https://img.shields.io/badge/Email-mcx825798%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:mcx825798@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-mcx825798--ui-181717?logo=github&logoColor=white)](https://github.com/mcx825798-ui)
