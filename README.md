@@ -21,9 +21,10 @@ I'm looking for **software engineering roles in C++, AI full-stack and C#**.
 - **[Resume Helper AI](https://github.com/mcx825798-ui/resume-helper-ai)**: a job and application tracker that compares a résumé with a job
   description and suggests rewrites grounded in a résumé guide through retrieval (RAG). A server-side check flags rewrites
   that add numbers, tools or claims not in the original. React, TypeScript, Node.js, Express, MongoDB; 257 automated tests.
-- **[CreatorPilot](https://github.com/mcx825798-ui/creator-pilot-demo)**: a desktop AI content workbench for solo creators
-  (Tauri, React, a Python sidecar, AWS). A team project of about 10 people, the source is private and the repo
-  holds a demo video and the architecture.
+- **[CreatorPilot](https://github.com/mcx825798-ui/creator-pilot-demo)**: a desktop AI content workbench for solo creators.
+  It turns a topic into a checked post and publishes to X as text, an image, or a short video, with human approval before anything goes out.
+  Tauri, React, a local Python sidecar, and AWS (Lambda, DynamoDB, Fargate). A team project of about 10 people, the source is private and the repo
+  holds a demo video and the architecture. I built the shared React component library and its CI and packaging.
 
 ## Looking for
 
