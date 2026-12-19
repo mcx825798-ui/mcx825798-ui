@@ -21,9 +21,15 @@
 
 ## 💼 Experience
 
-| Role | What I did |
-|---|---|
-| 🏭 **ASMPT SMT Singapore**, R&D Software Intern (Jan–May 2026, credit-bearing; summer internship May 30–Jul 31 2026) | Refactored a legacy .NET 4.8 internal enterprise ERP system to .NET 10 with MVVM and a backup database, migrated its email processing from Exchange Web Services to Microsoft Graph API, built full-stack features on C#/ASP.NET, built a web app that automates chip assembly machine failure file analysis (nearly 100% less manual analysis time), wrote Python/Shell scripts for hardware output analysis, built an end-to-end AI code generation pipeline (SDD, TDD, agent hooks, MCP servers) and used it to move the ERP frontend from jQuery to React.js and automate its CI/CD |
+### 🏭 R&D Software Intern · ASMPT SMT Singapore
+*Jan–May 2026 (credit-bearing), then a summer internship May 30 – Jul 31 2026*
+
+- 🔧 Refactored a legacy .NET 4.8 internal enterprise ERP system to .NET 10 with MVVM and a backup database
+- 📧 Migrated its email processing from Exchange Web Services to Microsoft Graph API
+- 🧩 Built full-stack features on C# / ASP.NET
+- 📊 Built a web app that automates chip assembly machine failure file analysis, with nearly 100% less manual analysis time
+- 🐍 Wrote Python and Shell scripts for hardware output analysis
+- 🤖 Built an end-to-end AI code generation pipeline (SDD, TDD, agent hooks, MCP servers), and used it to move the ERP frontend from jQuery to React.js and automate its CI/CD
 
 ## ⚙️ C++ systems
 
